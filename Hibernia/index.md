@@ -1,14 +1,14 @@
 # Hibernia Saga (Contested Lands)
 
 Current Season
-: [Summer 1254](Hibernia%2F%2FSummer%201254%2Findex.md)
+: [[Hibernia Saga (Contested Lands) - Summer 1254]]
 
 Error Report
-: [Ingame Advancement](Hibernia%2F%2FSummer%201254%2Ferrors.md)
+: [[Hibernia Saga (Contested Lands) - Summer 1254 Errors]]
 
 Game Start
-: [Game Start](Hibernia%2F%2FGameStart%2Findex.md)
+: [[Hibernia Saga (Contested Lands) - Game Start]]
 
 Error Report
-: [Game Start](Hibernia%2F%2FGameStart%2Ferrors.md)
+: [[Hibernia Saga (Contested Lands) - Game Start Errors]]
 
